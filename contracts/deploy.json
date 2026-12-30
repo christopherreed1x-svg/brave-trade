@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "BraveTrade92b2",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
